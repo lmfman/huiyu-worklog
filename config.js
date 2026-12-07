@@ -9,6 +9,6 @@
  *   改在網頁右上角「☁️ 雲端設定」輸入一次即可（會安全儲存在該裝置瀏覽器內）。
  */
 window.HUIYU_CONFIG = {
-  GAS_API_URL: '',
+  GAS_API_URL: 'https://script.google.com/macros/s/AKfycbyth1SQKGHpblxMOPC79mZU0HRlH2VcYCsyhnHAXGyQgZoofGbtcjv8CJiebwzHEmcCxw/exec',
   GAS_API_TOKEN: '',
 };
